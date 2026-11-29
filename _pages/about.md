@@ -1,34 +1,57 @@
+
 ---
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Soft Robotics | Data-Driven Modeling | Intelligent Control
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
+  scrollable: true
+  limit: 3
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am **Huai Xiao**, a researcher specializing in **soft robotics, nonlinear system modeling, and intelligent control**. I received my Ph.D. in Control Science and Engineering from **China University of Geosciences (Wuhan)** in June 2025.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research focuses on the modeling, identification, and control of complex robotic systems, particularly **pneumatic soft manipulators** and **rigid–flexible–soft robotic mechanisms**. I am interested in integrating physics-based modeling, data-driven learning, Koopman operator theory, and robust model predictive control to address nonlinearities, uncertainties, and external disturbances in robotic systems.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+## Research Interests
+
+- **Soft Robotics:** Design, modeling, and control of soft manipulators and robotic actuators.
+- **Data-Driven Modeling:** System identification, Koopman operator-based learning, and physics-informed neural networks.
+- **Advanced Control:** Robust model predictive control, iterative learning control, and disturbance compensation.
+- **Intelligent Robotic Manipulation:** Modeling and control of rigid–flexible–soft robotic fingers and grasping systems.
+
+## Education
+
+**Ph.D. in Control Science and Engineering**  
+China University of Geosciences (Wuhan), China  
+June 2025
+
+## Research Experience
+
+**Research Assistant Professor / Postdoctoral Researcher**  
+University of Zielona Góra, Poland  
+December 2025 – Present
+
+**Visiting Ph.D. Researcher**  
+Tokyo University of Technology, Japan  
+December 2022 – December 2024
+
+## Research Objective
+
+My research aims to develop reliable, data-efficient, and computationally tractable modeling and control methods for robotic systems with complex nonlinear dynamics, uncertainties, and physical constraints.
