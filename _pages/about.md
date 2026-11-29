@@ -6,7 +6,7 @@ subtitle: Assistant Professor / Postdoctoral Researcher, University of Zielona G
 
 profile:
   align: right
-  image:
+  image: Photo2026.jpg
   image_circular: false
   more_info: >
 
